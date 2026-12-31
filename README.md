@@ -17,6 +17,9 @@ Para actualizarlo, sube los archivos nuevos encima de los viejos. El juego coge 
 
 - Toca a una persona, una casa o un coche para ver qué puedes hacer.
 - Deja el dedo puesto en el mapa para mandar ahí a alguien, construir o fundar una base.
+- Al mandar a alguien eliges cuántos van y en qué vehículo. Si no hay bastantes libres, esperan; toca el encargo para ver en qué punto está.
+- Para una muralla: deja el dedo puesto, «Construir aquí» y «Cerrar el paso», o trázala tú a mano punto a punto.
+- Las bocas de metro y las alcantarillas se tocan para bajar.
 - Con dos dedos acercas y alejas el mapa.
 - En **Base** están la defensa, las obras, la despensa, la luz, el equipo y las bases.
 - Los iconos de arriba son lo que tenéis: en rojo falta, en verde sobra. Tócalos para ver los números.
